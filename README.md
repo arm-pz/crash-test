@@ -15,6 +15,8 @@ Install:
 npx skills add arm-pz/crash-test --skill crash-test
 ```
 
+Also on ClawHub: https://clawhub.ai/arm-pz/skills/crash-test
+
 Ask it things like:
 
 - "crash test this: should we split the app into two services?"
