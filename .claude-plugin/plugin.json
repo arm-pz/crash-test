@@ -1,7 +1,7 @@
 {
   "name": "crash-test",
-  "version": "1.0.0",
-  "description": "Crash-tests a decision before you build it: four fixed roles draft in separate contexts, cross-review anonymously, and a chair merges on evidence and grounds the winner against your source.",
+  "version": "1.1.0",
+  "description": "Crash-tests a decision before you build it: four fixed roles draft in separate contexts, cross-review anonymously, and a chair merges on evidence and grounds the winner against your source. Optional Boardroom track for executive session, premortem, innovation lab, and strategic retreat.",
   "author": {
     "name": "Abdul Rahman P Z"
   },
